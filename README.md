@@ -28,3 +28,14 @@ Marmara Üniversitesi Teknoloji Fakültesi Bilgisayar Mühendisliği birinci sı
 - Vize sonrası paylaşılan ders dosyalarını kapsar. Etik sunusunun yalnızca ilk 42 sayfası var
 - Haftalık plandaki algoritma, programlama dilleri ve yazılım mühendisliği konuları o dosyalarda olmadığı için burada da yok
 - Sorular slaytlardan çıkarılmış tahminler, eski sınav sorusu değil. Kitabı bir hoca okumadı
+
+# İş Sağlığı ve Güvenliği: final için konu özeti ve test
+
+**[PDF'i indir](https://github.com/akdrli/first-semester-finals-book/raw/main/ISG-Final.pdf)** (41 sayfa, 1 MB)
+
+- Beş ünite: ergonomi ve yük kaldırma, bakım ve onarım, yangın ve acil durum planları, kişisel koruyucu donanımlar, risk değerlendirmesi (L tipi matris, Fine-Kinney, FMEA)
+- Dört şıklı 115 test sorusu: 65'i ünite sonlarında, 50'si iki denemede. Hepsinin cevabı nedeniyle birlikte
+- Bir sayfalık "sınavdan önceki gece" özeti
+- 8. haftadan 14. haftaya kadar olan altı ders sunusunu kapsar, sunuların kendisi burada yok
+- Slaytların birbiriyle ya da güncel mevzuatla çeliştiği yerler işaretli. 9-10. hafta sunusunun yenileneceği belirtilmiş, sonradan değişmiş olabilir
+- Sorular slaytlardan çıkarılmış tahminler, eski sınav sorusu değil. Bu notları bir hoca okumadı
