@@ -1,6 +1,6 @@
-# Matematik I, Lineer Cebir, Fizik I: final kitabı
+# Final kitapları
 
-Marmara Üniversitesi Teknoloji Fakültesi Bilgisayar Mühendisliği birinci sınıf, birinci dönem finalleri için konu anlatımı ve soru kitabı.
+Marmara Üniversitesi Teknoloji Fakültesi Bilgisayar Mühendisliği birinci sınıf, birinci dönem finalleri için konu anlatımı ve soru kitapları.
 
 **[PDF'i indir](https://github.com/akdrli/first-semester-finals-book/raw/main/1-Donem-Final-Kitabi.pdf)** (330 sayfa, 8 MB)
 
