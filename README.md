@@ -17,3 +17,14 @@ Marmara Üniversitesi Teknoloji Fakültesi Bilgisayar Mühendisliği birinci sı
 - Matematik I ve Lineer Cebir, Mat1085 ve Mat1087 için duyurulan final konularına göre yazıldı. Fizik I için resmi liste yok, o bölüm ders notlarını ve paylaşılan uygulamaları izliyor.
 - Marmara'nın eski finalleri bulunamadı. Hangi konunun ne kadar sorulduğu başka üniversitelerin sınavlarından sayıldı.
 - Sayısal sonuçlar ve ara adımlar programla kontrol edildi ama kitabı bir hoca okumadı. Hata bulursan ders ve soru numarasıyla haber ver.
+
+# Bilgisayar Mühendisliğine Giriş: final için konu anlatımı ve test
+
+**[PDF'i indir](https://github.com/akdrli/first-semester-finals-book/raw/main/Bilgisayar-Muhendisligine-Giris-Final.pdf)** (36 sayfa, 1 MB)
+
+- Dört ünite: bilgisayar ağları ve İnternet, veritabanı, yapay zekâ, bilgisayar mühendisliğinde etik
+- Beş şıklı 80 test sorusu: 40'ı ünite sonlarında, 40'ı iki denemede. Hepsinin cevabı nedeniyle birlikte
+- İki sayfalık "sınavdan önceki gece" özeti
+- Vize sonrası paylaşılan ders dosyalarını kapsar. Etik sunusunun yalnızca ilk 42 sayfası var
+- Haftalık plandaki algoritma, programlama dilleri ve yazılım mühendisliği konuları o dosyalarda olmadığı için burada da yok
+- Sorular slaytlardan çıkarılmış tahminler, eski sınav sorusu değil. Kitabı bir hoca okumadı
